@@ -5,6 +5,8 @@
 
 Aevov's Quantum Mirror Theory: A Unified Framework for Observer, Observation, and Reality | Author: Babatope Yishai Afolabi | DOI: 10.5281/zenodo.18407686 and is part of the "Aevov Trinity" for the "Theory Of Everything" under "Afolabi Unified Framework"
 
+QUantum Mirror Theory is also Quantum Mathematical Topology
+
 **A Unified Framework for Observer, Observation, and Reality**
 
 *By Babatope Yishai Afolabi | cr8OS Foundation*
