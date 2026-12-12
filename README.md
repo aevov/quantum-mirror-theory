@@ -78,6 +78,16 @@ quantum-mirror-theory/
 
 ---
 
+## Position Layer
+
+Quantum Mirror Theory is one of the three constitutive theories of the Afolabi Unified Framework, stated in
+[ResonancePhysics](https://github.com/aevov/ResonancePhysics). The position those theories formalise is published
+as seven papers in [aevov/philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), whose attribution record names Ifá cosmology as the
+root, and the same papers are carried as pages on
+[spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence). The condition set that turns the position into a checkable
+claim is [aevov/physics-of-intelligence](https://github.com/aevov/physics-of-intelligence). The derivation runs from that position to the conditions to this
+mirror-operator claim; this repository states a stage theory and adds no premise to the position.
+
 ## Citation
 
 ```bibtex
