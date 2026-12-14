@@ -94,9 +94,9 @@ Quantum Mirror Theory states a stage theory of the observer, the observation and
 system, and the position it is read against is stated in the section above. The estate publishes
 that designation as a separate record, [`aevov/opensi`](https://github.com/aevov/opensi), rendered
 as a Space at [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). Its
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/69dc80db0cd332120df2de28b44ccd725f7ae02e/DESIGNATION.md)
-is read here at commit `69dc80db0cd332120df2de28b44ccd725f7ae02e`: 3,901 bytes, SHA-256
-`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, which are the byte count and
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
+is read here at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`: 8,681 bytes, SHA-256
+`4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, which are the byte count and
 digest the raw route served at that commit on 14 December 2026. The Space's pages are read at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html),
 [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html) and
@@ -119,13 +119,33 @@ carrying the status that record prints for it, including the rows it states it h
 repository names the designation and links it; it takes no grade from it, adds no condition to that
 set, and states no capability claim for the stage theory on the strength of the class name.
 
+The class is a comparative claim, and the estate publishes it as a count taken from a sibling
+record. That record is the condition census,
+[`comparisons/C-06-si-condition-census.md`](https://github.com/aevov/physics-of-intelligence/blob/d37dce2d308c/comparisons/C-06-si-condition-census.md),
+read at commit `d37dce2d308c` (2026-12-14) as 56,796 bytes hashing to sha256 prefix
+`effd74faf1c84a53`; its fenced `census` block is 226 machine-readable rows. 23 third-party artefacts
+over 19 named parties are graded on 184 cells against the 8 conditions, and 0 of them state a
+condition as a property of the system the artefact describes: 57 cells are graded `present`, where
+the matched term is doing some other work in the sentence, and 127 are graded `none`, counted per
+condition as C-1 in 12, C-2 in 10, C-3 in 10, C-4 in 10, SEC-1 in 0, SEC-2 in 1, SEC-3 in 13, SEC-4
+in 1. 4 `stated` cells in that grid belong to this estate's own `CONDITIONS.md`, graded by the same
+read, so a result of all zeros for the third-party population is distinguishable from an instrument
+that cannot return a nonzero verdict. What that count supports is a statement about requirements: a
+system built to satisfy the 8 conditions needs a quantum, resonance and sentience native
+environment, and is therefore reached on the quantum web through the estate's own naming layer, at
+`opensi.quantum` and `opensi.q` resolved through Quantum Name Service, rather than on the
+conventional labels the paragraph below reads. Three bounds travel with the count as the dossier
+publishes them: it grades published descriptions rather than machines, its population is the 23
+artefacts its own section 3 lists and not every system in the field, and it claims no ranking of any
+party.
+
 The designation publishes a definition carrying a status on every row rather than an enforceable
 exclusion over the words "SI" or "Open SI", so general, commercial and political use of those words
 by others is not contested here. The estate holds none of the seven conventional labels for the
 name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/69dc80db0cd332120df2de28b44ccd725f7ae02e/NAME-INVENTORY.md#L78)
+[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
 read on 14 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
