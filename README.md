@@ -110,8 +110,8 @@ The relation is a naming relation and it runs one way. A stage theory is a claim
 is described, and it neither qualifies for a substrate class nor is disqualified from one. Open SI
 names the substrate class; the conditions that decide membership in it are the ones
 [`aevov/thermics`](https://github.com/aevov/thermics) states at commit
-`32ae9f2f531dc1530e44bf3ac0474269bb83c910` in
-[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/32ae9f2f531dc1530e44bf3ac0474269bb83c910/CONDITIONS.md):
+`b5787a8498ec88ce3a0c628f148af15214a45577` in
+[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/b5787a8498ec88ce3a0c628f148af15214a45577/CONDITIONS.md):
 33,232 bytes, SHA-256 `ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7`, read at
 that commit and matched against the bytes its raw route served on 14 December 2026. The set is the
 four definitional conditions C-1 to C-4 and the four relational conditions SEC-1 to SEC-4, each
