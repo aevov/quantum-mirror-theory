@@ -94,8 +94,8 @@ Quantum Mirror Theory states a stage theory of the observer, the observation and
 system, and the position it is read against is stated in the section above. The estate publishes
 that designation as a separate record, [`aevov/opensi`](https://github.com/aevov/opensi), rendered
 as a Space at [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). Its
-[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md)
-is read here at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`: 8,681 bytes, SHA-256
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md)
+is read here at commit `aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5`: 8,681 bytes, SHA-256
 `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, which are the byte count and
 digest the raw route served at that commit on 14 December 2026. The Space's pages are read at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html),
@@ -145,7 +145,7 @@ by others is not contested here. The estate holds none of the seven conventional
 name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/NAME-INVENTORY.md#L78)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/b40cd829fbdf1ee54d63ed4640f1b962e05ec1d8/NAME-INVENTORY.md#L79)
 read on 14 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
