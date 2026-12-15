@@ -97,10 +97,10 @@ as a Space at [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opens
 [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md)
 is read here at commit `aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5`: 8,681 bytes, SHA-256
 `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, which are the byte count and
-digest the raw route served at that commit on 14 December 2026. The Space's pages are read at
+digest the raw route served at that commit on 15 December 2026. The Space's pages are read at
 [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html),
 [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html) and
-[`estate.html`](https://wpwakanda-opensi.static.hf.space/estate.html), each HTTP 200 on 14 December
+[`estate.html`](https://wpwakanda-opensi.static.hf.space/estate.html), each HTTP 200 on 15 December
 2026. A page suffix added to the Hub route answers HTTP 404, which is why the pages are cited on the
 static host. The beat grid on those pages is an original rhythm and colour arrangement of the
 record's own status column. No lyric, melody, recording, artist's name or likeness appears there,
@@ -110,10 +110,10 @@ The relation is a naming relation and it runs one way. A stage theory is a claim
 is described, and it neither qualifies for a substrate class nor is disqualified from one. Open SI
 names the substrate class; the conditions that decide membership in it are the ones
 [`aevov/thermics`](https://github.com/aevov/thermics) states at commit
-`b5787a8498ec88ce3a0c628f148af15214a45577` in
-[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/b5787a8498ec88ce3a0c628f148af15214a45577/CONDITIONS.md):
+`4b1de42b0f25e265120229e603f317a8c26749d5` in
+[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/4b1de42b0f25e265120229e603f317a8c26749d5/CONDITIONS.md):
 33,232 bytes, SHA-256 `ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7`, read at
-that commit and matched against the bytes its raw route served on 14 December 2026. The set is the
+that commit and matched against the bytes its raw route served on 15 December 2026. The set is the
 four definitional conditions C-1 to C-4 and the four relational conditions SEC-1 to SEC-4, each
 carrying the status that record prints for it, including the rows it states it has not graded. This
 repository names the designation and links it; it takes no grade from it, adds no condition to that
@@ -146,7 +146,7 @@ name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the rec
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
 [NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/b40cd829fbdf1ee54d63ed4640f1b962e05ec1d8/NAME-INVENTORY.md#L79)
-read on 14 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
+read on 15 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
 answer was returned to grade. The route the estate uses for the name runs through the Quantum Name
