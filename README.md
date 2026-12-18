@@ -145,7 +145,7 @@ by others is not contested here. The estate holds none of the seven conventional
 name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's inventory
 reads all seven resolving to registrations this estate does not hold, so this section does not say
 the name is absent from the domain system. What that inventory states is narrower, and it is
-[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/ae35f0997b60a81672ab951a0fd2ad0dbbafb71d/NAME-INVENTORY.md#L79)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/0daf60f6e52c0bff4bcedd2f79676a471016ccd2/NAME-INVENTORY.md#L79)
 read on 15 December 2026: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the
 string `opensi`, and the ask for `opensi.q` at the resolve route returned no connection, so no
